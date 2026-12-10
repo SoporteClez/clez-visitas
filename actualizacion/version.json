@@ -1,6 +1,6 @@
 {
-  "version": "1.1.9",
+  "version": "1.1.10",
   "apk": "Clez-Visitas.apk",
-  "notas": "Propuesta solo con equipos y botón para agregar otros. Materiales más simple: Comprar, Lo pone Clez o Ya está en el sitio. Desde esta versión la app se actualiza sola.",
-  "fecha": "2026-12-10T17:34:53.551Z"
+  "notas": "PDF del iPhone ya no sale en blanco en informes largos. Excel cabe a lo ancho de la hoja al imprimir. La barra de arriba se ve completa en tablet.",
+  "fecha": "2026-12-10T17:46:09.742Z"
 }
