@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#071525" />
+    <title>Clez Visitas</title>
+    <!-- iPhone / iPad: se instala desde Safari con Compartir › Agregar a inicio -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Clez Visitas" />
+    <meta name="format-detection" content="telephone=no" />
+    <style>
+      /* Pantalla de inicio (la misma de la tarjeta digital de Clez). Va aquí para verse antes de que cargue la app. */
+      .boot {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 28px;
+        background:
+          radial-gradient(90% 70% at 50% 0%, rgba(56, 130, 186, 0.45), transparent 58%),
+          linear-gradient(180deg, #06101c 0%, #0a1c34 55%, #123054 100%);
+        transition: opacity 0.45s ease, visibility 0.45s ease;
+      }
+      .boot img { width: 210px; height: auto; animation: bootLogo 0.7s ease both; }
+      .boot-track { width: 148px; height: 3px; border-radius: 99px; background: rgba(255, 255, 255, 0.16); overflow: hidden; }
+      .boot-track span {
+        display: block;
+        height: 100%;
+        width: 0;
+        border-radius: inherit;
+        background: linear-gradient(90deg, #14b7c9, #2ad4e4);
+        animation: bootBar 1.35s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+      }
+      .boot.done { opacity: 0; visibility: hidden; pointer-events: none; }
+      @keyframes bootLogo { from { opacity: 0; transform: translateY(8px) scale(0.94); } to { opacity: 1; transform: none; } }
+      @keyframes bootBar { to { width: 100%; } }
+      @media (prefers-reduced-motion: reduce) { .boot img, .boot-track span { animation-duration: 0.01s; } }
+      @media print { .boot { display: none !important; } }
+    </style>
+    <script type="module" crossorigin src="./assets/index-DS1SFCez.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DLMN8leY.css">
+  </head>
+  <body>
+    <div class="boot" id="boot" role="status" aria-label="Cargando">
+      <img src="./assets/logo-clez-DaLsDd90.png" alt="" />
+      <div class="boot-track" aria-hidden="true"><span></span></div>
+    </div>
+    <div id="root"></div>
+  </body>
+</html>
